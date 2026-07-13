@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "e": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "components": {
+            "minecraft:custom_data": "{look_shot:1}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "tutorial:look_shot"
+  }
+}

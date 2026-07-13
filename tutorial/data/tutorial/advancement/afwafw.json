@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "id": "stick",
+      "components": {}
+    },
+    "title": "Test2",
+    "description": "Example.1",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "tutorial:root",
+  "criteria": {
+    "ea": {
+      "trigger": "minecraft:cured_zombie_villager"
+    }
+  }
+}

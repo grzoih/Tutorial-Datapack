@@ -1,0 +1,32 @@
+summon tnt ^ ^ ^2 {fuse:1,explosion_power:1}
+summon tnt ^ ^ ^4 {fuse:1,explosion_power:2}
+summon tnt ^ ^ ^6 {fuse:1,explosion_power:3}
+summon tnt ^ ^ ^8 {fuse:1,explosion_power:4}
+summon tnt ^ ^ ^10 {fuse:1,explosion_power:5}
+summon tnt ^ ^ ^12 {fuse:1,explosion_power:6}
+summon tnt ^ ^ ^14 {fuse:1,explosion_power:7}
+summon tnt ^ ^ ^16 {fuse:1,explosion_power:8}
+summon tnt ^ ^ ^18 {fuse:1,explosion_power:9}
+summon tnt ^ ^ ^20 {fuse:1,explosion_power:10}
+summon tnt ^ ^ ^22 {fuse:1,explosion_power:11}
+summon tnt ^ ^ ^24 {fuse:1,explosion_power:12}
+summon tnt ^ ^ ^26 {fuse:1,explosion_power:13}
+summon tnt ^ ^ ^28 {fuse:1,explosion_power:14}
+summon tnt ^ ^ ^30 {fuse:1,explosion_power:15}
+summon tnt ^ ^ ^32 {fuse:1,explosion_power:16}
+summon tnt ^ ^ ^34 {fuse:1,explosion_power:17}
+summon tnt ^ ^ ^36 {fuse:1,explosion_power:18}
+summon tnt ^ ^ ^38 {fuse:1,explosion_power:19}
+summon tnt ^ ^ ^40 {fuse:1,explosion_power:20}
+summon tnt ^ ^ ^42 {fuse:1,explosion_power:21}
+summon tnt ^ ^ ^44 {fuse:1,explosion_power:22}
+summon tnt ^ ^ ^46 {fuse:1,explosion_power:23}
+summon tnt ^ ^ ^48 {fuse:1,explosion_power:24}
+summon tnt ^ ^ ^50 {fuse:1,explosion_power:25}
+summon tnt ^ ^ ^52 {fuse:1,explosion_power:26}
+summon tnt ^ ^ ^54 {fuse:1,explosion_power:27}
+summon tnt ^ ^ ^56 {fuse:1,explosion_power:28}
+summon tnt ^ ^ ^58 {fuse:1,explosion_power:29}
+summon tnt ^ ^ ^60 {fuse:1,explosion_power:30}
+
+advancement revoke @a only tutorial:look_shot 

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "d e",
+    "ddd",
+    "d e"
+  ],
+  "key": {
+    "d": [
+      "minecraft:dirt"
+    ],
+    "e": [
+      "minecraft:emerald"
+    ]
+  },
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "components": {
+      "minecraft:weapon": {
+        "disable_blocking_for_seconds": 2
+      },
+      "minecraft:enchantments": {
+        "minecraft:sharpness": 255
+      }
+    }
+  }
+}

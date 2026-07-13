@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "e": {
+      "trigger": "minecraft:item_durability_changed",
+      "conditions": {
+        "item": {
+          "components": {
+            "minecraft:custom_data": "{stab_shot:1}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "tutorial:stab_shot"
+  }
+}

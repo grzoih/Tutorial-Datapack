@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:blackstone",
+      "components": {}
+    },
+    "title": "Test",
+    "description": "Example",
+    "background": "minecraft:block/grass_block_top",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}
